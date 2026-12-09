@@ -1,0 +1,3179 @@
+{
+  "meta": {
+    "name": "PeopleDay Assistant",
+    "faqVersion": "1.0",
+    "generatedFrom": "PeopleDay_AI_Knowledge_Base_v1.xlsx .xlsx",
+    "primarySource": "PeopleDay_AI_Knowledge_Base_v1.xlsx",
+    "secondarySources": [
+      "Recruiting Quick Cards 2026",
+      "Offer Quick Cards (Nov 2026)",
+      "Onboarding Quick Cards (Nov 2026)"
+    ],
+    "totalRecords": 59,
+    "categoryCounts": {
+      "Recruit": 25,
+      "Onboard": 19,
+      "Offer": 15
+    },
+    "categories": [
+      "All",
+      "Recruit",
+      "Offer",
+      "Onboard"
+    ],
+    "searchConfig": {
+      "topK": 5,
+      "minimumScore": 0.18,
+      "weights": {
+        "question": 0.34,
+        "keyword": 0.22,
+        "intent": 0.18,
+        "category": 0.08,
+        "synonym": 0.1,
+        "fuzzy": 0.08
+      }
+    },
+    "disclaimer": "All answers are sourced verbatim from the PeopleDay FAQ workbook and validated against the PeopleDay Quick Card decks."
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "How do I start creating a Job Requisition?",
+      "answer": "Log in to PeopleDay and access Company Info from the homepage.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 5",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 5
+        }
+      ],
+      "keywords": [
+        "company info",
+        "job requisition",
+        "create requisition"
+      ],
+      "enrichedKeywords": [
+        "login",
+        "log in",
+        "sign in",
+        "homepage",
+        "home page",
+        "start",
+        "begin",
+        "first step"
+      ],
+      "synonyms": [
+        "company info",
+        "job requisition",
+        "create requisition",
+        "login",
+        "log in",
+        "sign in",
+        "homepage",
+        "home page",
+        "start",
+        "begin",
+        "first step",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "start_requisition",
+      "intentTerms": [
+        "login",
+        "log in",
+        "sign in",
+        "homepage",
+        "home page",
+        "company info",
+        "start",
+        "begin",
+        "first step"
+      ]
+    },
+    {
+      "id": "2",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Where can I find positions available for requisition creation?",
+      "answer": "Open Position Org Chart under Company Info and select the relevant position.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 5",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 5
+        }
+      ],
+      "keywords": [
+        "position org chart",
+        "open position",
+        "vacancy"
+      ],
+      "enrichedKeywords": [
+        "position",
+        "org chart",
+        "organisation chart",
+        "organizational chart",
+        "open role",
+        "headcount",
+        "position code"
+      ],
+      "synonyms": [
+        "position org chart",
+        "open position",
+        "vacancy",
+        "position",
+        "org chart",
+        "organisation chart",
+        "organizational chart",
+        "open role",
+        "headcount",
+        "position code",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "hiring",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "find_position",
+      "intentTerms": [
+        "position",
+        "org chart",
+        "organisation chart",
+        "organizational chart",
+        "vacancy",
+        "open role",
+        "headcount",
+        "position code"
+      ]
+    },
+    {
+      "id": "3",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "How do I create a new Job Requisition?",
+      "answer": "Select the position and click Action then Create Job Requisition.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 6",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 6
+        }
+      ],
+      "keywords": [
+        "create requisition",
+        "action button",
+        "requisition creation"
+      ],
+      "enrichedKeywords": [
+        "create job requisition",
+        "create req",
+        "new req",
+        "raise requisition",
+        "open requisition",
+        "req"
+      ],
+      "synonyms": [
+        "create requisition",
+        "action button",
+        "requisition creation",
+        "create job requisition",
+        "create req",
+        "new req",
+        "raise requisition",
+        "open requisition",
+        "req",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "create_requisition",
+      "intentTerms": [
+        "create job requisition",
+        "create req",
+        "action button",
+        "new req",
+        "raise requisition",
+        "open requisition",
+        "req"
+      ]
+    },
+    {
+      "id": "4",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "What should I do after clicking Create Job Requisition?",
+      "answer": "Keep today's creation date and click Create.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 6",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 6
+        }
+      ],
+      "keywords": [
+        "creation date",
+        "create requisition"
+      ],
+      "enrichedKeywords": [
+        "pop up",
+        "popup",
+        "confirm",
+        "create button"
+      ],
+      "synonyms": [
+        "creation date",
+        "create requisition",
+        "pop up",
+        "popup",
+        "confirm",
+        "create button",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "create_requisition_record",
+      "intentTerms": [
+        "pop up",
+        "popup",
+        "creation date",
+        "confirm",
+        "create button"
+      ]
+    },
+    {
+      "id": "5",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "How do I open the Job Requisition form?",
+      "answer": "Click the light-blue icon displayed after the requisition is created.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slides 6-7",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 6
+        },
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 7
+        }
+      ],
+      "keywords": [
+        "job requisition form",
+        "blue icon"
+      ],
+      "enrichedKeywords": [
+        "light blue icon",
+        "card",
+        "id number",
+        "open form",
+        "requisition detail"
+      ],
+      "synonyms": [
+        "job requisition form",
+        "blue icon",
+        "light blue icon",
+        "card",
+        "id number",
+        "open form",
+        "requisition detail",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "open_requisition_form",
+      "intentTerms": [
+        "light blue icon",
+        "blue icon",
+        "card",
+        "id number",
+        "open form",
+        "requisition detail"
+      ]
+    },
+    {
+      "id": "6",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Which fields must I complete in the requisition form?",
+      "answer": "Complete Expected Job Start Date and Business Reason.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 7",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 7
+        }
+      ],
+      "keywords": [
+        "expected start date",
+        "business reason"
+      ],
+      "enrichedKeywords": [
+        "expected job start date",
+        "start date",
+        "mandatory field",
+        "required field",
+        "fill in"
+      ],
+      "synonyms": [
+        "expected start date",
+        "business reason",
+        "expected job start date",
+        "start date",
+        "mandatory field",
+        "required field",
+        "fill in",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "complete_requisition",
+      "intentTerms": [
+        "expected job start date",
+        "start date",
+        "business reason",
+        "mandatory field",
+        "required field",
+        "fill in"
+      ]
+    },
+    {
+      "id": "7",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "How do I submit a requisition to HRBP?",
+      "answer": "Click Approve and Send to Local HRBP at the bottom of the form.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 7",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 7
+        }
+      ],
+      "keywords": [
+        "send to hrbp",
+        "local hrbp"
+      ],
+      "enrichedKeywords": [
+        "approve and send to local hrbp",
+        "send to local hrbp",
+        "submit",
+        "validate"
+      ],
+      "synonyms": [
+        "send to hrbp",
+        "local hrbp",
+        "approve and send to local hrbp",
+        "send to local hrbp",
+        "submit",
+        "validate",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "submit_requisition",
+      "intentTerms": [
+        "approve and send to local hrbp",
+        "send to local hrbp",
+        "submit",
+        "local hrbp",
+        "validate"
+      ]
+    },
+    {
+      "id": "8",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Can I add comments when sending a requisition?",
+      "answer": "Yes, comments can be added before confirming submission.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 7",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 7
+        }
+      ],
+      "keywords": [
+        "comment",
+        "requisition approval"
+      ],
+      "enrichedKeywords": [
+        "note",
+        "remark",
+        "message"
+      ],
+      "synonyms": [
+        "comment",
+        "requisition approval",
+        "note",
+        "remark",
+        "message",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "add_comment",
+      "intentTerms": [
+        "comment",
+        "note",
+        "remark",
+        "message"
+      ]
+    },
+    {
+      "id": "9",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Who reviews my requisition after submission?",
+      "answer": "The Local HRBP reviews the requisition after submission.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 2",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 2
+        }
+      ],
+      "keywords": [
+        "hrbp review",
+        "approval workflow"
+      ],
+      "enrichedKeywords": [
+        "review",
+        "local hrbp review",
+        "reviewer",
+        "who reviews"
+      ],
+      "synonyms": [
+        "hrbp review",
+        "approval workflow",
+        "review",
+        "local hrbp review",
+        "reviewer",
+        "who reviews",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "requisition_review",
+      "intentTerms": [
+        "review",
+        "local hrbp review",
+        "reviewer",
+        "who reviews"
+      ]
+    },
+    {
+      "id": "10",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Who approves the requisition after HRBP?",
+      "answer": "The HR Leader reviews and approves the requisition.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 2",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 2
+        }
+      ],
+      "keywords": [
+        "hr leader",
+        "approval chain"
+      ],
+      "enrichedKeywords": [
+        "workflow",
+        "next approver",
+        "escalate"
+      ],
+      "synonyms": [
+        "hr leader",
+        "approval chain",
+        "workflow",
+        "next approver",
+        "escalate",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "approval_workflow",
+      "intentTerms": [
+        "hr leader",
+        "approval chain",
+        "workflow",
+        "next approver",
+        "escalate"
+      ]
+    },
+    {
+      "id": "11",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Who gives final approval for a requisition?",
+      "answer": "The final approval is completed by the CPO or CFO.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 2",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 2
+        }
+      ],
+      "keywords": [
+        "cpo approval",
+        "cfo approval"
+      ],
+      "enrichedKeywords": [
+        "cpo",
+        "cfo",
+        "final approval",
+        "last approver",
+        "final sign off"
+      ],
+      "synonyms": [
+        "cpo approval",
+        "cfo approval",
+        "cpo",
+        "cfo",
+        "final approval",
+        "last approver",
+        "final sign off",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "final_approval",
+      "intentTerms": [
+        "cpo",
+        "cfo",
+        "final approval",
+        "last approver",
+        "final sign off"
+      ]
+    },
+    {
+      "id": "12",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "What information do I need before creating a requisition?",
+      "answer": "You should know the position, expected start date and business reason.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slides 5-7",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 5
+        },
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 7
+        }
+      ],
+      "keywords": [
+        "job start date",
+        "business need"
+      ],
+      "enrichedKeywords": [
+        "prerequisite",
+        "prepare",
+        "before creating",
+        "information needed"
+      ],
+      "synonyms": [
+        "job start date",
+        "business need",
+        "prerequisite",
+        "prepare",
+        "before creating",
+        "information needed",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "prerequisites_requisition",
+      "intentTerms": [
+        "prerequisite",
+        "prepare",
+        "before creating",
+        "information needed"
+      ]
+    },
+    {
+      "id": "13",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Where can I see positions in my team?",
+      "answer": "Under your position in Position Org Chart, you can view positions filled or open in your team.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 5",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 5
+        }
+      ],
+      "keywords": [
+        "position org chart",
+        "team positions"
+      ],
+      "enrichedKeywords": [
+        "my team",
+        "direct reports",
+        "filled position"
+      ],
+      "synonyms": [
+        "position org chart",
+        "team positions",
+        "my team",
+        "direct reports",
+        "filled position",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "view_team_positions",
+      "intentTerms": [
+        "my team",
+        "team positions",
+        "direct reports",
+        "filled position"
+      ]
+    },
+    {
+      "id": "14",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "How do I access Position Org Chart?",
+      "answer": "Go to Company Info and select Position Org Chart.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 5",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 5
+        }
+      ],
+      "keywords": [
+        "position org chart",
+        "company info"
+      ],
+      "enrichedKeywords": [
+        "org chart",
+        "navigate"
+      ],
+      "synonyms": [
+        "position org chart",
+        "company info",
+        "org chart",
+        "navigate",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "open_position_org_chart",
+      "intentTerms": [
+        "org chart",
+        "position org chart",
+        "company info",
+        "navigate"
+      ]
+    },
+    {
+      "id": "15",
+      "persona": "Manager",
+      "category": "Recruit",
+      "question": "Can I send a requisition back for correction?",
+      "answer": "The workflow allows previous approvers to send requisitions back to prior steps.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slides 11 and 14",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 11
+        },
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 14
+        }
+      ],
+      "keywords": [
+        "send back",
+        "correction",
+        "workflow"
+      ],
+      "enrichedKeywords": [
+        "return",
+        "reject",
+        "bounce back",
+        "rework"
+      ],
+      "synonyms": [
+        "send back",
+        "correction",
+        "workflow",
+        "return",
+        "reject",
+        "bounce back",
+        "rework",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "return_requisition",
+      "intentTerms": [
+        "send back",
+        "return",
+        "reject",
+        "correction",
+        "bounce back",
+        "rework"
+      ]
+    },
+    {
+      "id": "16",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "When will I receive onboarding tasks?",
+      "answer": "After TA initiates onboarding for the new hire.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "ta onboarding",
+        "onboarding initiated"
+      ],
+      "enrichedKeywords": [
+        "onboarding tasks",
+        "assigned tasks",
+        "new hire tasks",
+        "when",
+        "trigger",
+        "notify"
+      ],
+      "synonyms": [
+        "ta onboarding",
+        "onboarding initiated",
+        "onboarding tasks",
+        "assigned tasks",
+        "new hire tasks",
+        "when",
+        "trigger",
+        "notify",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "receive_onboarding_tasks",
+      "intentTerms": [
+        "onboarding tasks",
+        "assigned tasks",
+        "new hire tasks",
+        "when",
+        "trigger",
+        "notify"
+      ]
+    },
+    {
+      "id": "17",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "How do I know I have onboarding actions to complete?",
+      "answer": "Onboarding tasks will appear on your homepage when a newcomer joins your team.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 12",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 12
+        }
+      ],
+      "keywords": [
+        "onboarding tasks",
+        "homepage"
+      ],
+      "enrichedKeywords": [
+        "see tasks",
+        "pending task",
+        "homepage tile",
+        "newcomer",
+        "to do"
+      ],
+      "synonyms": [
+        "onboarding tasks",
+        "homepage",
+        "see tasks",
+        "pending task",
+        "homepage tile",
+        "newcomer",
+        "to do",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "view_tasks",
+      "intentTerms": [
+        "see tasks",
+        "pending task",
+        "homepage tile",
+        "newcomer",
+        "to do"
+      ]
+    },
+    {
+      "id": "18",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "Where can I see all onboarding tasks?",
+      "answer": "Open the Onboarding dashboard from the Home menu.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 12",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 12
+        }
+      ],
+      "keywords": [
+        "onboarding dashboard",
+        "onboarding menu"
+      ],
+      "enrichedKeywords": [
+        "task list",
+        "all tasks",
+        "overview"
+      ],
+      "synonyms": [
+        "onboarding dashboard",
+        "onboarding menu",
+        "task list",
+        "all tasks",
+        "overview",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "open_dashboard",
+      "intentTerms": [
+        "onboarding dashboard",
+        "task list",
+        "all tasks",
+        "overview"
+      ]
+    },
+    {
+      "id": "19",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "How do I start an onboarding task?",
+      "answer": "Click Complete Now on the homepage task.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 12",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 12
+        }
+      ],
+      "keywords": [
+        "complete now",
+        "onboarding task"
+      ],
+      "enrichedKeywords": [
+        "begin task",
+        "open task",
+        "start"
+      ],
+      "synonyms": [
+        "complete now",
+        "onboarding task",
+        "begin task",
+        "open task",
+        "start",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "start_task",
+      "intentTerms": [
+        "complete now",
+        "begin task",
+        "open task",
+        "start"
+      ]
+    },
+    {
+      "id": "20",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "How do I access the onboarding dashboard?",
+      "answer": "Use the Home drop-down menu and select Onboarding.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 12",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 12
+        }
+      ],
+      "keywords": [
+        "home menu",
+        "onboarding dashboard"
+      ],
+      "enrichedKeywords": [
+        "drop down",
+        "navigation",
+        "onboarding menu"
+      ],
+      "synonyms": [
+        "home menu",
+        "onboarding dashboard",
+        "drop down",
+        "navigation",
+        "onboarding menu",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "access_dashboard",
+      "intentTerms": [
+        "home menu",
+        "drop down",
+        "navigation",
+        "onboarding menu"
+      ]
+    },
+    {
+      "id": "21",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "How do I schedule onboarding meetings?",
+      "answer": "Open Schedule Onboarding Meetings and click Start.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "schedule onboarding meeting",
+        "start meeting"
+      ],
+      "enrichedKeywords": [
+        "schedule onboarding meetings",
+        "schedule meeting",
+        "book meeting",
+        "calendar",
+        "day one meeting"
+      ],
+      "synonyms": [
+        "schedule onboarding meeting",
+        "start meeting",
+        "schedule onboarding meetings",
+        "schedule meeting",
+        "book meeting",
+        "calendar",
+        "day one meeting",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "schedule_meeting",
+      "intentTerms": [
+        "schedule onboarding meetings",
+        "schedule meeting",
+        "book meeting",
+        "calendar",
+        "day one meeting"
+      ]
+    },
+    {
+      "id": "22",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "How do I create a meeting for a new hire?",
+      "answer": "Click Add Meeting and complete the required fields.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "add meeting",
+        "onboarding meeting"
+      ],
+      "enrichedKeywords": [
+        "new meeting",
+        "invite",
+        "meeting details",
+        "required fields"
+      ],
+      "synonyms": [
+        "add meeting",
+        "onboarding meeting",
+        "new meeting",
+        "invite",
+        "meeting details",
+        "required fields",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "create_meeting",
+      "intentTerms": [
+        "add meeting",
+        "new meeting",
+        "invite",
+        "meeting details",
+        "required fields"
+      ]
+    },
+    {
+      "id": "23",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "Can I invite participants to onboarding meetings?",
+      "answer": "Yes, use Add Participants when setting up the meeting.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "add participants",
+        "meeting attendees"
+      ],
+      "enrichedKeywords": [
+        "attendees",
+        "invitees",
+        "participants",
+        "guests"
+      ],
+      "synonyms": [
+        "add participants",
+        "meeting attendees",
+        "attendees",
+        "invitees",
+        "participants",
+        "guests",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "add_participants",
+      "intentTerms": [
+        "add participants",
+        "attendees",
+        "invitees",
+        "participants",
+        "guests"
+      ]
+    },
+    {
+      "id": "24",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "Are predefined meeting templates available?",
+      "answer": "Yes, Employee First Day Meeting and Employee First Day Lunch can be selected.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "first day meeting",
+        "first day lunch"
+      ],
+      "enrichedKeywords": [
+        "template",
+        "employee first day meeting",
+        "employee first day lunch",
+        "predefined",
+        "default meeting"
+      ],
+      "synonyms": [
+        "first day meeting",
+        "first day lunch",
+        "template",
+        "employee first day meeting",
+        "employee first day lunch",
+        "predefined",
+        "default meeting",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "meeting_template",
+      "intentTerms": [
+        "template",
+        "employee first day meeting",
+        "employee first day lunch",
+        "predefined",
+        "default meeting"
+      ]
+    },
+    {
+      "id": "25",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "How do I write a welcome message?",
+      "answer": "Open Write Welcome Message and click Start.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "welcome message",
+        "onboarding message"
+      ],
+      "enrichedKeywords": [
+        "write welcome message",
+        "welcome",
+        "welcome note",
+        "greeting"
+      ],
+      "synonyms": [
+        "welcome message",
+        "onboarding message",
+        "write welcome message",
+        "welcome",
+        "welcome note",
+        "greeting",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "start_welcome_message",
+      "intentTerms": [
+        "write welcome message",
+        "welcome",
+        "welcome note",
+        "greeting"
+      ]
+    },
+    {
+      "id": "26",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "Can I edit the welcome message before sending it?",
+      "answer": "Yes, you can edit the proposed text before submission.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "edit welcome message"
+      ],
+      "enrichedKeywords": [
+        "edit message",
+        "customize",
+        "personalise",
+        "personalize",
+        "modify text"
+      ],
+      "synonyms": [
+        "edit welcome message",
+        "edit message",
+        "customize",
+        "personalise",
+        "personalize",
+        "modify text",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "customize_message",
+      "intentTerms": [
+        "edit message",
+        "customize",
+        "personalise",
+        "personalize",
+        "modify text"
+      ]
+    },
+    {
+      "id": "27",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "How do I finish the welcome message task?",
+      "answer": "Click Submit after reviewing the message.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "submit welcome message",
+        "onboarding communication"
+      ],
+      "enrichedKeywords": [
+        "submit",
+        "finish",
+        "send message",
+        "complete welcome task"
+      ],
+      "synonyms": [
+        "submit welcome message",
+        "onboarding communication",
+        "submit",
+        "finish",
+        "send message",
+        "complete welcome task",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "submit_message",
+      "intentTerms": [
+        "submit",
+        "finish",
+        "send message",
+        "complete welcome task"
+      ]
+    },
+    {
+      "id": "28",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "What is the purpose of onboarding tasks?",
+      "answer": "Onboarding tasks help ensure a warm welcome for the newcomer.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 12",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 12
+        }
+      ],
+      "keywords": [
+        "new hire experience",
+        "onboarding purpose"
+      ],
+      "enrichedKeywords": [
+        "purpose",
+        "why",
+        "goal",
+        "benefit",
+        "warm welcome"
+      ],
+      "synonyms": [
+        "new hire experience",
+        "onboarding purpose",
+        "purpose",
+        "why",
+        "goal",
+        "benefit",
+        "warm welcome",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "onboarding_objective",
+      "intentTerms": [
+        "purpose",
+        "why",
+        "goal",
+        "benefit",
+        "warm welcome",
+        "new hire experience"
+      ]
+    },
+    {
+      "id": "29",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "Will I receive an email when onboarding starts?",
+      "answer": "Hiring Managers receive an automated confirmation email when onboarding is initiated.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "confirmation email",
+        "onboarding email"
+      ],
+      "enrichedKeywords": [
+        "notification",
+        "automated email",
+        "email alert"
+      ],
+      "synonyms": [
+        "confirmation email",
+        "onboarding email",
+        "notification",
+        "automated email",
+        "email alert",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hiring manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "receive_confirmation",
+      "intentTerms": [
+        "confirmation email",
+        "notification",
+        "automated email",
+        "email alert"
+      ]
+    },
+    {
+      "id": "30",
+      "persona": "Manager",
+      "category": "Onboard",
+      "question": "What are my responsibilities in PeopleDay onboarding?",
+      "answer": "Receive onboarding notifications and complete all assigned new hire tasks.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slides 10-13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 10
+        },
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "manager onboarding",
+        "hiring manager tasks"
+      ],
+      "enrichedKeywords": [
+        "responsibility",
+        "my role",
+        "duties",
+        "hiring manager",
+        "what do i do"
+      ],
+      "synonyms": [
+        "manager onboarding",
+        "hiring manager tasks",
+        "responsibility",
+        "my role",
+        "duties",
+        "hiring manager",
+        "what do i do",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "manager",
+        "hm",
+        "line manager",
+        "people manager"
+      ],
+      "intent": "manager_onboarding_responsibilities",
+      "intentTerms": [
+        "responsibility",
+        "my role",
+        "duties",
+        "hiring manager",
+        "what do i do"
+      ]
+    },
+    {
+      "id": "31",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "Where do I find requisitions awaiting my review?",
+      "answer": "A Job Requisition tile appears on your PeopleDay homepage when action is required.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "job requisition tile",
+        "homepage",
+        "pending approval"
+      ],
+      "enrichedKeywords": [
+        "pending requisition",
+        "awaiting review",
+        "tile",
+        "needs attention",
+        "my queue",
+        "inbox"
+      ],
+      "synonyms": [
+        "job requisition tile",
+        "homepage",
+        "pending approval",
+        "pending requisition",
+        "awaiting review",
+        "tile",
+        "needs attention",
+        "my queue",
+        "inbox",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "view_pending_requisition",
+      "intentTerms": [
+        "pending requisition",
+        "awaiting review",
+        "tile",
+        "needs attention",
+        "my queue",
+        "inbox"
+      ]
+    },
+    {
+      "id": "32",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "How do I open a requisition for review?",
+      "answer": "Click the Job Requisition tile to open the requisition form.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "requisition form",
+        "review requisition"
+      ],
+      "enrichedKeywords": [
+        "open requisition",
+        "click tile"
+      ],
+      "synonyms": [
+        "requisition form",
+        "review requisition",
+        "open requisition",
+        "click tile",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "open_requisition",
+      "intentTerms": [
+        "open requisition",
+        "review requisition",
+        "click tile"
+      ]
+    },
+    {
+      "id": "33",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "What Hiring Team information must I complete?",
+      "answer": "Complete the Recruiter/HRBP Local and HR Leader fields.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "hiring team",
+        "recruiter",
+        "hr leader"
+      ],
+      "enrichedKeywords": [
+        "recruiter hrbp local",
+        "hr leader field",
+        "team members",
+        "assign"
+      ],
+      "synonyms": [
+        "hiring team",
+        "recruiter",
+        "hr leader",
+        "recruiter hrbp local",
+        "hr leader field",
+        "team members",
+        "assign",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "complete_hiring_team",
+      "intentTerms": [
+        "hiring team",
+        "recruiter hrbp local",
+        "hr leader field",
+        "team members",
+        "assign"
+      ]
+    },
+    {
+      "id": "34",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "Where do I assign the Recruiter?",
+      "answer": "Assign the recruiter in the Recruiter/HRBP Local field under Hiring Team.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "assign recruiter",
+        "recruiter hrbp local"
+      ],
+      "enrichedKeywords": [
+        "recruiter field",
+        "select recruiter",
+        "recruiter"
+      ],
+      "synonyms": [
+        "assign recruiter",
+        "recruiter hrbp local",
+        "recruiter field",
+        "select recruiter",
+        "recruiter",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "assign_recruiter",
+      "intentTerms": [
+        "assign recruiter",
+        "recruiter field",
+        "select recruiter",
+        "recruiter"
+      ]
+    },
+    {
+      "id": "35",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "Where do I assign the HR Leader?",
+      "answer": "Assign the HR Leader in the Hiring Team section of the requisition.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "assign hr leader",
+        "hiring team"
+      ],
+      "enrichedKeywords": [
+        "hr leader field",
+        "select hr leader"
+      ],
+      "synonyms": [
+        "assign hr leader",
+        "hiring team",
+        "hr leader field",
+        "select hr leader",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "assign_hr_leader",
+      "intentTerms": [
+        "assign hr leader",
+        "hr leader field",
+        "select hr leader"
+      ]
+    },
+    {
+      "id": "36",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "What onboarding setting should I verify?",
+      "answer": "Check whether the Onboarding field is set to Yes or No.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "onboarding setting",
+        "onboarding eligibility"
+      ],
+      "enrichedKeywords": [
+        "onboarding yes no",
+        "onboarding flag",
+        "eligibility",
+        "position information"
+      ],
+      "synonyms": [
+        "onboarding setting",
+        "onboarding eligibility",
+        "onboarding yes no",
+        "onboarding flag",
+        "eligibility",
+        "position information",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "verify_onboarding_setting",
+      "intentTerms": [
+        "onboarding yes no",
+        "onboarding flag",
+        "eligibility",
+        "position information"
+      ]
+    },
+    {
+      "id": "37",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "What happens if Onboarding is set to No?",
+      "answer": "The candidate will not be eligible for the PeopleDay onboarding process.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "onboarding no",
+        "onboarding eligibility"
+      ],
+      "enrichedKeywords": [
+        "not eligible",
+        "excluded",
+        "not applicable"
+      ],
+      "synonyms": [
+        "onboarding no",
+        "onboarding eligibility",
+        "not eligible",
+        "excluded",
+        "not applicable",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "onboarding_not_eligible",
+      "intentTerms": [
+        "onboarding no",
+        "not eligible",
+        "excluded",
+        "not applicable"
+      ]
+    },
+    {
+      "id": "38",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "What happens if Onboarding is set to Yes?",
+      "answer": "The onboarding process can later be initiated from the candidate profile.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 10",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 10
+        }
+      ],
+      "keywords": [
+        "onboarding yes",
+        "initiate onboarding"
+      ],
+      "enrichedKeywords": [
+        "eligible",
+        "candidate profile"
+      ],
+      "synonyms": [
+        "onboarding yes",
+        "initiate onboarding",
+        "eligible",
+        "candidate profile",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "onboarding_eligible",
+      "intentTerms": [
+        "onboarding yes",
+        "eligible",
+        "initiate onboarding",
+        "candidate profile"
+      ]
+    },
+    {
+      "id": "39",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "How do I approve and send a requisition to HR Leader?",
+      "answer": "Click Approve & Send to HR Leader and confirm the action.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 11",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 11
+        }
+      ],
+      "keywords": [
+        "send to hr leader",
+        "approve requisition"
+      ],
+      "enrichedKeywords": [
+        "approve and send to hr leader",
+        "confirm validation"
+      ],
+      "synonyms": [
+        "send to hr leader",
+        "approve requisition",
+        "approve and send to hr leader",
+        "confirm validation",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "send_to_hr_leader",
+      "intentTerms": [
+        "approve and send to hr leader",
+        "approve requisition",
+        "confirm validation"
+      ]
+    },
+    {
+      "id": "40",
+      "persona": "HRBP",
+      "category": "Recruit",
+      "question": "Can I return a requisition to the Manager?",
+      "answer": "Yes, the requisition can be sent back to the previous step for correction.",
+      "source": "Quick Cards-Recruiting-2026_NDE.pptx - Slide 11",
+      "sourceRefs": [
+        {
+          "document": "Quick Cards-Recruiting-2026_NDE.pptx",
+          "label": "Recruiting Quick Cards 2026",
+          "slide": 11
+        }
+      ],
+      "keywords": [
+        "send back",
+        "correction",
+        "manager"
+      ],
+      "enrichedKeywords": [
+        "send back to manager",
+        "return to manager",
+        "previous step",
+        "manager correction"
+      ],
+      "synonyms": [
+        "send back",
+        "correction",
+        "manager",
+        "send back to manager",
+        "return to manager",
+        "previous step",
+        "manager correction",
+        "recruitment",
+        "recruiting",
+        "requisition",
+        "headcount",
+        "hiring",
+        "vacancy",
+        "job posting",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "return_to_manager",
+      "intentTerms": [
+        "send back to manager",
+        "return to manager",
+        "previous step",
+        "manager correction"
+      ]
+    },
+    {
+      "id": "41",
+      "persona": "HRBP",
+      "category": "Offer",
+      "question": "Where do I find offers awaiting my approval?",
+      "answer": "A job offer tile appears under Needs Attention on the homepage.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "job offer tile",
+        "needs attention",
+        "offer approval"
+      ],
+      "enrichedKeywords": [
+        "offer tile",
+        "pending offer",
+        "offer request",
+        "approval queue"
+      ],
+      "synonyms": [
+        "job offer tile",
+        "needs attention",
+        "offer approval",
+        "offer tile",
+        "pending offer",
+        "offer request",
+        "approval queue",
+        "offer",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "view_offer_request",
+      "intentTerms": [
+        "offer approval",
+        "needs attention",
+        "offer tile",
+        "pending offer",
+        "offer request",
+        "approval queue"
+      ]
+    },
+    {
+      "id": "42",
+      "persona": "HRBP",
+      "category": "Offer",
+      "question": "How do I review an offer request?",
+      "answer": "Open the offer details by selecting Check Details from the homepage tile.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "check details",
+        "review offer"
+      ],
+      "enrichedKeywords": [
+        "offer details",
+        "view offer",
+        "open offer"
+      ],
+      "synonyms": [
+        "check details",
+        "review offer",
+        "offer details",
+        "view offer",
+        "open offer",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "open_offer_details",
+      "intentTerms": [
+        "check details",
+        "offer details",
+        "view offer",
+        "open offer"
+      ]
+    },
+    {
+      "id": "43",
+      "persona": "HRBP",
+      "category": "Offer",
+      "question": "What actions can I take when reviewing an offer?",
+      "answer": "You can approve or decline the offer request.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "approve offer",
+        "decline offer"
+      ],
+      "enrichedKeywords": [
+        "offer approval",
+        "who approves the offer",
+        "review offer"
+      ],
+      "synonyms": [
+        "approve offer",
+        "decline offer",
+        "offer approval",
+        "who approves the offer",
+        "review offer",
+        "offer",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "review_offer",
+      "intentTerms": [
+        "approve offer",
+        "decline offer",
+        "offer approval",
+        "who approves the offer",
+        "review offer"
+      ]
+    },
+    {
+      "id": "44",
+      "persona": "HRBP",
+      "category": "Offer",
+      "question": "What should I do if I decline an offer?",
+      "answer": "You must provide comments explaining the reason for the rejection.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "offer rejection",
+        "decline comments"
+      ],
+      "enrichedKeywords": [
+        "decline",
+        "reject offer",
+        "rejection reason",
+        "why declined",
+        "comments"
+      ],
+      "synonyms": [
+        "offer rejection",
+        "decline comments",
+        "decline",
+        "reject offer",
+        "rejection reason",
+        "why declined",
+        "comments",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "decline_offer",
+      "intentTerms": [
+        "decline",
+        "reject offer",
+        "rejection reason",
+        "why declined",
+        "comments"
+      ]
+    },
+    {
+      "id": "45",
+      "persona": "HRBP",
+      "category": "Offer",
+      "question": "What should I do after approving an offer?",
+      "answer": "Inform TA that the offer has been approved.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "approved offer",
+        "notify ta"
+      ],
+      "enrichedKeywords": [
+        "inform ta",
+        "let ta know",
+        "tell ta"
+      ],
+      "synonyms": [
+        "approved offer",
+        "notify ta",
+        "inform ta",
+        "let ta know",
+        "tell ta",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "notify_ta_offer",
+      "intentTerms": [
+        "inform ta",
+        "notify ta",
+        "let ta know",
+        "tell ta"
+      ]
+    },
+    {
+      "id": "46",
+      "persona": "HRBP",
+      "category": "Offer",
+      "question": "When should the offer be sent to the candidate?",
+      "answer": "The offer should be sent within 24 hours after approval.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "send offer",
+        "24 hours"
+      ],
+      "enrichedKeywords": [
+        "offer letter",
+        "issue offer",
+        "timeline"
+      ],
+      "synonyms": [
+        "send offer",
+        "24 hours",
+        "offer letter",
+        "issue offer",
+        "timeline",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "send_offer",
+      "intentTerms": [
+        "send offer",
+        "24 hours",
+        "offer letter",
+        "issue offer",
+        "timeline"
+      ]
+    },
+    {
+      "id": "47",
+      "persona": "HRBP",
+      "category": "Offer",
+      "question": "Should TA be informed when the offer is sent?",
+      "answer": "Yes, TA should be notified when offer documents are sent to the candidate.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 13",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 13
+        }
+      ],
+      "keywords": [
+        "notify ta",
+        "offer documents"
+      ],
+      "enrichedKeywords": [
+        "contract sent",
+        "notification",
+        "cc ta",
+        "manual contract"
+      ],
+      "synonyms": [
+        "notify ta",
+        "offer documents",
+        "contract sent",
+        "notification",
+        "cc ta",
+        "manual contract",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "notify_offer_sent",
+      "intentTerms": [
+        "offer documents",
+        "contract sent",
+        "notification",
+        "cc ta",
+        "manual contract"
+      ]
+    },
+    {
+      "id": "48",
+      "persona": "HRBP",
+      "category": "Onboard",
+      "question": "Where do I find Review New Hire Data tasks?",
+      "answer": "A Review New Hire Data tile will appear on your homepage when action is required.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 9",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 9
+        }
+      ],
+      "keywords": [
+        "review new hire data",
+        "homepage"
+      ],
+      "enrichedKeywords": [
+        "new hire data tile",
+        "new hire review",
+        "data check",
+        "homepage tile"
+      ],
+      "synonyms": [
+        "review new hire data",
+        "homepage",
+        "new hire data tile",
+        "new hire review",
+        "data check",
+        "homepage tile",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "view_new_hire_data",
+      "intentTerms": [
+        "review new hire data",
+        "new hire data tile",
+        "new hire review",
+        "data check",
+        "homepage tile"
+      ]
+    },
+    {
+      "id": "49",
+      "persona": "HRBP",
+      "category": "Onboard",
+      "question": "What information should I verify during Review New Hire Data?",
+      "answer": "Verify compensation information and job-related data.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 9",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 9
+        }
+      ],
+      "keywords": [
+        "compensation data",
+        "job data"
+      ],
+      "enrichedKeywords": [
+        "compensation",
+        "salary check",
+        "job information",
+        "verify data",
+        "check fields",
+        "event reason",
+        "hpc"
+      ],
+      "synonyms": [
+        "compensation data",
+        "job data",
+        "compensation",
+        "salary check",
+        "job information",
+        "verify data",
+        "check fields",
+        "event reason",
+        "hpc",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "verify_new_hire_data",
+      "intentTerms": [
+        "compensation",
+        "salary check",
+        "job data",
+        "job information",
+        "verify data",
+        "check fields",
+        "event reason",
+        "hpc"
+      ]
+    },
+    {
+      "id": "50",
+      "persona": "HRBP",
+      "category": "Onboard",
+      "question": "How can I remind managers to complete onboarding tasks?",
+      "answer": "Use the Nudge functionality available in the onboarding dashboard.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 9",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 9
+        }
+      ],
+      "keywords": [
+        "nudge",
+        "manager reminder",
+        "onboarding tasks"
+      ],
+      "enrichedKeywords": [
+        "remind",
+        "reminder",
+        "chase manager",
+        "follow up",
+        "dashboard"
+      ],
+      "synonyms": [
+        "nudge",
+        "manager reminder",
+        "onboarding tasks",
+        "remind",
+        "reminder",
+        "chase manager",
+        "follow up",
+        "dashboard",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "hrbp",
+        "human resources business partner",
+        "people partner",
+        "pp",
+        "local hrbp"
+      ],
+      "intent": "send_nudge",
+      "intentTerms": [
+        "nudge",
+        "remind",
+        "reminder",
+        "chase manager",
+        "follow up",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "51",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "What is the first step after a candidate verbally accepts the offer?",
+      "answer": "Move the candidate to Offer status in PeopleDay.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 6",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 6
+        }
+      ],
+      "keywords": [
+        "move candidate to offer",
+        "verbal acceptance",
+        "offer stage"
+      ],
+      "enrichedKeywords": [
+        "verbal offer",
+        "status change"
+      ],
+      "synonyms": [
+        "move candidate to offer",
+        "verbal acceptance",
+        "offer stage",
+        "verbal offer",
+        "status change",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "move_to_offer",
+      "intentTerms": [
+        "move candidate to offer",
+        "verbal acceptance",
+        "verbal offer",
+        "offer stage",
+        "status change"
+      ]
+    },
+    {
+      "id": "52",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "How do I access the candidate list for offer preparation?",
+      "answer": "Go to Recruiting, locate the Job Requisition, and click the candidate number to open View All Candidates.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 6",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 6
+        }
+      ],
+      "keywords": [
+        "recruiting",
+        "candidate list",
+        "view all candidates"
+      ],
+      "enrichedKeywords": [
+        "job requisitions list",
+        "candidate number"
+      ],
+      "synonyms": [
+        "recruiting",
+        "candidate list",
+        "view all candidates",
+        "job requisitions list",
+        "candidate number",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "access_candidate_list",
+      "intentTerms": [
+        "view all candidates",
+        "candidate list",
+        "job requisitions list",
+        "candidate number",
+        "recruiting"
+      ]
+    },
+    {
+      "id": "53",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "What should I do if the candidate does not appear in All Candidates?",
+      "answer": "Send the External Private Posting link and ask the candidate to complete the application and upload their CV.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 7",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 7
+        }
+      ],
+      "keywords": [
+        "external private posting",
+        "candidate application",
+        "cv upload"
+      ],
+      "enrichedKeywords": [
+        "posting link",
+        "invite to apply",
+        "apply link",
+        "candidate missing"
+      ],
+      "synonyms": [
+        "external private posting",
+        "candidate application",
+        "cv upload",
+        "posting link",
+        "invite to apply",
+        "apply link",
+        "candidate missing",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "invite_candidate_apply",
+      "intentTerms": [
+        "external private posting",
+        "posting link",
+        "invite to apply",
+        "apply link",
+        "cv upload",
+        "candidate missing"
+      ]
+    },
+    {
+      "id": "54",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "How do I move a candidate to Prepare Offer status?",
+      "answer": "Open the candidate record, select Offer, choose Prepare Offer, and click Save.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 8",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 8
+        }
+      ],
+      "keywords": [
+        "prepare offer",
+        "candidate status",
+        "offer workflow"
+      ],
+      "enrichedKeywords": [
+        "candidate record",
+        "status offer",
+        "save"
+      ],
+      "synonyms": [
+        "prepare offer",
+        "candidate status",
+        "offer workflow",
+        "candidate record",
+        "status offer",
+        "save",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "prepare_offer",
+      "intentTerms": [
+        "prepare offer",
+        "candidate record",
+        "status offer",
+        "save"
+      ]
+    },
+    {
+      "id": "55",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "How do I start the offer approval process?",
+      "answer": "Select Take Action → Offer → Offer Approval from the candidate record.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 9",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 9
+        }
+      ],
+      "keywords": [
+        "offer approval",
+        "take action",
+        "approval workflow"
+      ],
+      "enrichedKeywords": [
+        "send for approval",
+        "initiate approval",
+        "start approval"
+      ],
+      "synonyms": [
+        "offer approval",
+        "take action",
+        "approval workflow",
+        "send for approval",
+        "initiate approval",
+        "start approval",
+        "offer",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "start_offer_approval",
+      "intentTerms": [
+        "take action",
+        "offer approval",
+        "send for approval",
+        "initiate approval",
+        "start approval"
+      ]
+    },
+    {
+      "id": "56",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "Who should be selected as the approver for an offer?",
+      "answer": "Choose the appropriate PP as the Current Approver before sending for approval.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 9",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 9
+        }
+      ],
+      "keywords": [
+        "pp approver",
+        "current approver",
+        "people partner"
+      ],
+      "enrichedKeywords": [
+        "pp",
+        "approver version",
+        "select approver",
+        "who approves the offer"
+      ],
+      "synonyms": [
+        "pp approver",
+        "current approver",
+        "people partner",
+        "pp",
+        "approver version",
+        "select approver",
+        "who approves the offer",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "select_approver",
+      "intentTerms": [
+        "current approver",
+        "pp",
+        "people partner",
+        "approver version",
+        "select approver",
+        "who approves the offer"
+      ]
+    },
+    {
+      "id": "57",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "What information must be completed before sending an offer for approval?",
+      "answer": "Complete all required offer details before submitting for approval.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 9",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 9
+        }
+      ],
+      "keywords": [
+        "offer details",
+        "approval submission",
+        "offer information"
+      ],
+      "enrichedKeywords": [
+        "mandatory fields",
+        "fill details",
+        "before approval",
+        "required information"
+      ],
+      "synonyms": [
+        "offer details",
+        "approval submission",
+        "offer information",
+        "mandatory fields",
+        "fill details",
+        "before approval",
+        "required information",
+        "offer",
+        "offer approval",
+        "compensation",
+        "salary",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "complete_offer_details",
+      "intentTerms": [
+        "offer details",
+        "mandatory fields",
+        "fill details",
+        "before approval",
+        "required information"
+      ]
+    },
+    {
+      "id": "58",
+      "persona": "TA",
+      "category": "Offer",
+      "question": "Why is the offer approval form important?",
+      "answer": "It serves as the source for contract information, start dates, and salary details.",
+      "source": "QuickCards_Offer_20261120.pptx - Slide 9",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Offer_20261120.pptx",
+          "label": "Offer Quick Cards (Nov 2026)",
+          "slide": 9
+        }
+      ],
+      "keywords": [
+        "contract data",
+        "salary information",
+        "start date"
+      ],
+      "enrichedKeywords": [
+        "source of contract",
+        "salary",
+        "why important",
+        "single source of truth"
+      ],
+      "synonyms": [
+        "contract data",
+        "salary information",
+        "start date",
+        "source of contract",
+        "salary",
+        "why important",
+        "single source of truth",
+        "offer",
+        "offer approval",
+        "compensation",
+        "package",
+        "approval",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "offer_data_source",
+      "intentTerms": [
+        "source of contract",
+        "salary",
+        "start date",
+        "contract data",
+        "why important",
+        "single source of truth"
+      ]
+    },
+    {
+      "id": "59",
+      "persona": "TA",
+      "category": "Onboard",
+      "question": "When can onboarding be initiated in PeopleDay?",
+      "answer": "Once the offer has been signed and returned by the candidate.",
+      "source": "QuickCards_Onboard_20261120.pptx - Slide 6",
+      "sourceRefs": [
+        {
+          "document": "QuickCards_Onboard_20261120.pptx",
+          "label": "Onboarding Quick Cards (Nov 2026)",
+          "slide": 6
+        }
+      ],
+      "keywords": [
+        "signed offer",
+        "initiate onboarding"
+      ],
+      "enrichedKeywords": [
+        "start onboarding",
+        "hands off",
+        "move to onboarding"
+      ],
+      "synonyms": [
+        "signed offer",
+        "initiate onboarding",
+        "start onboarding",
+        "hands off",
+        "move to onboarding",
+        "onboarding",
+        "onboard",
+        "new hire",
+        "newcomer",
+        "joining",
+        "day one",
+        "induction",
+        "ta",
+        "talent acquisition",
+        "recruiter",
+        "recruiting team"
+      ],
+      "intent": "initiate_onboarding",
+      "intentTerms": [
+        "initiate onboarding",
+        "start onboarding",
+        "signed offer",
+        "hands off",
+        "move to onboarding"
+      ]
+    }
+  ]
+}

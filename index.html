@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="PeopleDay Assistant — offline FAQ search for Recruit, Offer and Onboard processes." />
+<meta name="color-scheme" content="light dark" />
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<title>PeopleDay Assistant</title>
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563EB'/><path d='M16 8l6 3.2v5.1c0 4-2.6 6.7-6 7.7-3.4-1-6-3.7-6-7.7v-5.1L16 8z' fill='white'/></svg>" />
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h2"/></symbol>
+    <symbol id="i-userplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8" cy="7" r="4"/><path d="M20 8v6"/><path d="M23 11h-6"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
+    <symbol id="i-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-thumbs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.3a2 2 0 0 0 2-1.7l1.4-9a2 2 0 0 0-2-2.3z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 3.5"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1A10 10 0 0 0 4 5.6L2 8"/><path d="M2 3v5h5"/><path d="M2 12.9A10 10 0 0 0 20 18.4l2-2.4"/><path d="M22 21v-5h-5"/></symbol>
+    <symbol id="i-csv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-json" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1"/><path d="M16 3h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></symbol>
+  </defs>
+</svg>
+
+<div class="app" id="app">
+  <div class="sidebar-backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Knowledge base navigation">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><svg><use href="#i-shield"/></svg></div>
+      <div class="brand-text">
+        <div class="brand-title">PeopleDay Assistant</div>
+        <div class="brand-sub">HR Process Knowledge Base</div>
+      </div>
+    </div>
+
+    <div class="sidebar-scroll">
+      <p class="side-label">Categories</p>
+      <nav class="nav" id="nav" role="tablist" aria-label="Filter by category">
+        <button class="nav-item" role="tab" data-category="All" aria-selected="true">
+          <span class="nav-icon" aria-hidden="true"><svg><use href="#i-grid"/></svg></span>
+          <span class="nav-label">All</span>
+          <span class="nav-count" data-count="All">0</span>
+        </button>
+        <button class="nav-item" role="tab" data-category="Recruit" aria-selected="false">
+          <span class="nav-icon" aria-hidden="true"><svg><use href="#i-users"/></svg></span>
+          <span class="nav-label">Recruit</span>
+          <span class="nav-count" data-count="Recruit">0</span>
+        </button>
+        <button class="nav-item" role="tab" data-category="Offer" aria-selected="false">
+          <span class="nav-icon" aria-hidden="true"><svg><use href="#i-file"/></svg></span>
+          <span class="nav-label">Offer</span>
+          <span class="nav-count" data-count="Offer">0</span>
+        </button>
+        <button class="nav-item" role="tab" data-category="Onboard" aria-selected="false">
+          <span class="nav-icon" aria-hidden="true"><svg><use href="#i-userplus"/></svg></span>
+          <span class="nav-label">Onboard</span>
+          <span class="nav-count" data-count="Onboard">0</span>
+        </button>
+      </nav>
+
+      <p class="side-label">Administration</p>
+      <nav class="nav" aria-label="Administration">
+        <button class="nav-item" id="btnAdmin">
+          <span class="nav-icon" aria-hidden="true"><svg><use href="#i-database"/></svg></span>
+          <span class="nav-label">Knowledge Base</span>
+        </button>
+        <button class="nav-item" id="btnExportJsonSide">
+          <span class="nav-icon" aria-hidden="true"><svg><use href="#i-json"/></svg></span>
+          <span class="nav-label">Export FAQ JSON</span>
+        </button>
+        <button class="nav-item" id="btnExportTxtSide">
+          <span class="nav-icon" aria-hidden="true"><svg><use href="#i-download"/></svg></span>
+          <span class="nav-label">Export Conversation</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="side-footer">
+      <div class="kb-status">
+        <span class="kb-dot" aria-hidden="true"></span>
+        <span id="kbStatus">Offline · Loading knowledge base…</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn burger" id="btnBurger" aria-label="Open categories menu" aria-expanded="false">
+        <svg><use href="#i-burger"/></svg>
+      </button>
+      <div class="topbar-title">
+        <h1>PeopleDay Assistant</h1>
+        <span class="topbar-chip" id="activeFilterChip">All categories</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btnNewChat" title="New conversation" aria-label="New conversation">
+          <svg><use href="#i-plus"/></svg>
+        </button>
+        <button class="icon-btn hide-sm" id="btnTheme" title="Toggle theme" aria-label="Toggle colour theme">
+          <svg id="themeIcon"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn" id="btnMenu" title="More actions" aria-label="More actions" aria-expanded="false" aria-haspopup="true">
+          <svg><use href="#i-more"/></svg>
+        </button>
+        <div class="menu" id="menu" role="menu" aria-label="Application actions">
+          <div class="menu-head">Administration</div>
+          <button class="menu-item" role="menuitem" data-action="admin"><svg><use href="#i-database"/></svg><span>Knowledge Base</span><small id="menuKbCount"></small></button>
+          <button class="menu-item" role="menuitem" data-action="import-excel"><svg><use href="#i-upload"/></svg><span>Import FAQ Excel</span><small>.xlsx</small></button>
+          <button class="menu-item" role="menuitem" data-action="import-csv"><svg><use href="#i-csv"/></svg><span>Import FAQ CSV</span><small>.csv</small></button>
+          <div class="menu-sep"></div>
+          <div class="menu-head">Export</div>
+          <button class="menu-item" role="menuitem" data-action="export-json"><svg><use href="#i-json"/></svg><span>FAQ JSON</span></button>
+          <button class="menu-item" role="menuitem" data-action="export-txt"><svg><use href="#i-download"/></svg><span>Conversation TXT</span></button>
+          <div class="menu-sep"></div>
+          <button class="menu-item" role="menuitem" data-action="reset"><svg><use href="#i-refresh"/></svg><span>Reload faq.json</span></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="conversation" id="conversation" role="log" aria-live="polite" aria-label="Conversation">
+      <div class="thread" id="thread"></div>
+    </div>
+
+    <div class="composer-wrap">
+      <div class="composer">
+        <form id="composerForm" autocomplete="off">
+          <div class="composer-inner">
+            <textarea id="input" rows="1" placeholder="Ask a PeopleDay question — e.g. how do I create a requisition?" aria-label="Ask a question" enterkeyhint="send"></textarea>
+            <button class="send-btn" type="submit" id="btnSend" disabled aria-label="Send question">
+              <svg><use href="#i-send"/></svg>
+            </button>
+          </div>
+        </form>
+        <div class="composer-hint">
+          <span><kbd class="kbd">Enter</kbd> to send · <kbd class="kbd">Shift</kbd> + <kbd class="kbd">Enter</kbd> for a new line</span>
+          <div class="composer-filters" id="chipFilters" role="group" aria-label="Quick category filter">
+            <button class="filter-chip" data-category="All" aria-pressed="true">All</button>
+            <button class="filter-chip" data-category="Recruit" aria-pressed="false">Recruit</button>
+            <button class="filter-chip" data-category="Offer" aria-pressed="false">Offer</button>
+            <button class="filter-chip" data-category="Onboard" aria-pressed="false">Onboard</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<input type="file" id="fileInput" accept=".xlsx,.csv" hidden />
+
+<!-- Import modal -->
+<div class="overlay" id="importOverlay" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <div style="flex:1">
+        <h2 id="importTitle">Import FAQ data</h2>
+        <p>Load a new FAQ Excel or CSV export. The search index rebuilds immediately.</p>
+      </div>
+      <button class="icon-btn" data-close="importOverlay" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose or drop an FAQ file">
+        <svg><use href="#i-upload"/></svg>
+        <strong>Drop an .xlsx or .csv file here</strong>
+        <span>or click to browse — processed locally, nothing is uploaded</span>
+      </div>
+      <div class="file-list" id="importFiles"></div>
+      <div id="importNotice"></div>
+      <div class="notice info">
+        <svg><use href="#i-info"/></svg>
+        <span>Required columns: <strong>ID, Persona, Category, Question, Answer, Source, Keywords, Intent</strong>. Answers are used verbatim — nothing is generated.</span>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" data-close="importOverlay">Cancel</button>
+      <button class="btn btn-primary" id="btnConfirmImport" disabled>Apply import</button>
+    </div>
+  </div>
+</div>
+
+<!-- Knowledge base modal -->
+<div class="overlay" id="kbOverlay" role="dialog" aria-modal="true" aria-labelledby="kbTitle">
+  <div class="modal wide">
+    <div class="modal-head">
+      <div style="flex:1">
+        <h2 id="kbTitle">Knowledge base</h2>
+        <p>Source of truth: faq.json, generated from the PeopleDay FAQ workbook.</p>
+      </div>
+      <button class="icon-btn" data-close="kbOverlay" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <div class="kb-stats" id="kbStats"></div>
+      <div class="table-wrap">
+        <table class="kb">
+          <thead>
+            <tr><th>ID</th><th>Category</th><th>Persona</th><th>Question</th><th>Intent</th><th>Source</th></tr>
+          </thead>
+          <tbody id="kbTable"></tbody>
+        </table>
+      </div>
+      <div class="notice info" style="margin-top:14px">
+        <svg><use href="#i-info"/></svg>
+        <span id="kbSources"></span>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <span class="foot-spacer"></span>
+      <button class="btn" data-close="kbOverlay">Close</button>
+      <button class="btn btn-primary" id="btnKbExport"><svg><use href="#i-json"/></svg>Export FAQ JSON</button>
+    </div>
+  </div>
+</div>
+
+<!-- Slide viewer modal -->
+<div class="overlay" id="slideOverlay" role="dialog" aria-modal="true" aria-labelledby="slideTitle">
+  <div class="modal slide-viewer">
+    <div class="modal-head">
+      <div style="flex:1;min-width:0">
+        <h2 id="slideTitle">Source slide</h2>
+        <p id="slideSubtitle">Open a source link from a search result to view the slide.</p>
+      </div>
+      <button class="icon-btn" data-close="slideOverlay" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <div class="modal-body slide-body">
+      <div class="slide-stage" id="slideStage">
+        <img id="slideImage" alt="Source slide" />
+        <div class="slide-error" id="slideError" hidden>
+          <svg><use href="#i-alert"/></svg>
+          <span>Slide image could not be loaded.</span>
+        </div>
+      </div>
+      <div class="slide-controls">
+        <button class="sv-nav" id="slidePrev" aria-label="Previous slide"><svg><use href="#i-chevron-left"/></svg></button>
+        <span class="slide-counter" id="slideCounter"></span>
+        <button class="sv-nav" id="slideNext" aria-label="Next slide"><svg><use href="#i-chevron-right"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Transcript preview modal -->
+<div class="overlay" id="txtOverlay" role="dialog" aria-modal="true" aria-labelledby="txtTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <div style="flex:1">
+        <h2 id="txtTitle">Export conversation</h2>
+        <p>Plain-text transcript of this session, ready to share or archive.</p>
+      </div>
+      <button class="icon-btn" data-close="txtOverlay" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <pre class="transcript" id="txtPreview"></pre>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" id="btnCopyTxt">Copy</button>
+      <button class="btn btn-primary" id="btnDownloadTxt"><svg><use href="#i-download"/></svg>Download .txt</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-host" id="toastHost" aria-live="polite" aria-atomic="false"></div>
+
+<script src="assets/search-engine.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
